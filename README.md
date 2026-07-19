@@ -1,1 +1,1 @@
-# tabi_note_public
+# ようこそ、タビノートへ
